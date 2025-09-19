@@ -1,0 +1,129 @@
+html {
+    font-size: 10px;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+
+.layout {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.layout__left {
+    width: 70%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    transition: transform 500ms ease-in-out;  /*la transicion solo se aplica a la propeidad de la tranformación*/
+}
+
+.layout__right {
+    width:  30%;
+    height: 100%;
+    top: 0;
+    right: 0;
+    position: absolute;
+    transition: transform 500ms ease-in-out; /*la transicion solo se aplica a la propeidad de la tranformación*/
+}
+
+.left__bg  {
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.left__bg--1 {
+    background-image: url('../img/coche.jpg');
+}
+
+.left__bg--2 {
+    background-image: url('../img/coche2.jpg');
+}
+
+.left__bg--3 {
+    background-image: url('../img/coche3.jpg');
+}
+
+.left__bg--4 {
+    background-image: url('../img/coche4.jpg');
+}
+
+.btns__down,
+.btns__up {
+    color: #fff;
+    font-size: 3rem;
+    top: 50%;
+    position: absolute;
+    transform: translateY(-50%);
+    margin: 0 auto;
+    padding: 1rem;
+    border: none;
+    background-color: transparent;
+    transition: all 300ms ease;
+    cursor: pointer;
+}
+
+.btns__down:hover,
+.btns__up:hover {
+    color: #adabab;;
+}
+
+.btns__down {
+    right: 25%;
+}
+
+.btns__up {
+    right: 31%;
+}
+
+.right__content  {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.right__title {
+    color: #fff;
+    font-size: 2.5rem;
+    background-color: #313234;
+    margin-bottom: 2rem;
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+.right__description {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.right__content--1 {
+    background-color: #CBD2F6;
+}
+
+.right__content--2 {
+    background-color: #e5a6a6;
+}
+
+.right__content--3 {
+    background-color: #64b6a3;
+}
+
+.right__content--4 {
+    background-color: #b69764;
+}
+
